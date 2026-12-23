@@ -62,6 +62,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       KAFKA_BOOTSTRAP_SERVERS: kafka:${KAFKA_INTERNAL_PORT}
       KAFKA_TOPIC_ORDERS: ${KAFKA_TOPIC_ORDERS}
+      KAFKA_ENABLED: "true"
     ports:
       - "${API_PORT}:8000"
     depends_on:
